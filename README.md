@@ -21,33 +21,25 @@ This was a university project with a 5 member group:
 1. Clone the Repository
 
 ```
-```
 git clone https://github.com/your-username/your-repo.git
 cd your-repo
-```
 ```
 2. Install Frontend Dependencies
 
 ```
-```
 Make sure you have Node.js and npm installed, then:
 npm install
-```
 ```
 3. Set Up Python Environment
 Make sure Python 3.12.7 is installed. Create a virtual environment (optional but recommended):
 ```
-```
 python -m venv venv
 source venv/bin/activate  # On Windows use: venv\Scripts\activate
 ```
-```
 Then install Python dependencies. Inside the root backend folder (where server.py is located):
-```
 ```
 pip install flask flask-cors joblib pandas torch numpy requests sendgrid
 pip install scikit-learn==1.5.2
-```
 ```
 5. Add API Keys
 * SendGrid: Go to SendGrid, create an API key, and replace the api_key variable in server.py: api_key = "YOUR_SENDGRID_API_KEY"
@@ -58,16 +50,12 @@ pip install scikit-learn==1.5.2
 6. Run the Python Server
 From the backend folder run:
 ```
-```
 python server.py
-```
 ```
 This will start your Flask backend on http://localhost:5001.
 7. Run the Frontend
 In a separate terminal, start the frontend React app:
 ```
-```
 npm run dev
-```
 ```
 This should launch your development server at http://localhost:5173
